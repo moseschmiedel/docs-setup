@@ -1,0 +1,8 @@
+{
+	"tasks": {
+		"tsdoc": {
+			"inputs": ["$TURBO_DEFAULT$", ".env*"],
+			"outputs": [".tsdoc/**"]
+		}
+	}
+}

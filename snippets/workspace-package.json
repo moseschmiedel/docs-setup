@@ -1,0 +1,5 @@
+{
+	"scripts": {
+		"tsdoc": "bun ../../scripts/generate-package-tsdoc.mjs"
+	}
+}

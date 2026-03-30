@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Docs favicon">
+	<rect width="64" height="64" rx="14" fill="#153322" />
+	<path
+		d="M18 18h18c6.627 0 12 5.373 12 12v16H30c-6.627 0-12-5.373-12-12V18Zm12 6v16h12V30c0-3.314-2.686-6-6-6H30Z"
+		fill="#9ed7ae"
+	/>
+</svg>
