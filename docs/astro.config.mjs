@@ -3,6 +3,7 @@
 import starlight from "@astrojs/starlight";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
+import starlightThemeObsidian from "starlight-theme-obsidian";
 
 const [githubOwner, githubRepo] = (process.env.GITHUB_REPOSITORY ?? "").split("/");
 const isGitHubActions = process.env.GITHUB_ACTIONS === "true";
@@ -15,6 +16,10 @@ export default defineConfig({
 			title: "Project Documentation",
 			favicon: "/favicon.svg",
 			customCss: ["./src/styles/global.css"],
+			plugins: [starlightThemeObsidian({
+				backlinks: false,
+				graph: false,
+			})],
 			social: [
 				{
 					icon: "github",

@@ -3,18 +3,3 @@
 @import "@astrojs/starlight-tailwind";
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
-
-@theme {
-	--color-accent-200: #b7dfc2;
-	--color-accent-600: #1f7a4a;
-	--color-accent-900: #0f3d26;
-	--color-accent-950: #092818;
-	--color-gray-100: #f4f7f5;
-	--color-gray-200: #e7ece8;
-	--color-gray-300: #c2cdc6;
-	--color-gray-400: #89978f;
-	--color-gray-500: #5c6a61;
-	--color-gray-700: #334037;
-	--color-gray-800: #202920;
-	--color-gray-900: #151a16;
-}
